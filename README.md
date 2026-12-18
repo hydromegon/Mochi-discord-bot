@@ -4,7 +4,7 @@ Mochi is an activity-tracking DISCORD bot that counts a member's msgs and time s
 
 # Mochi TOS
 
-Welcome to Mochi ! By using Moc, you agree to these Terms of Service. Please read them carefully before using the bot.
+Welcome to Mochi ! By using Mochi, you agree to these Terms of Service. Please read them carefully before using the bot.
 
 # 1. Acceptance of Terms
 
