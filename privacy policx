@@ -1,0 +1,95 @@
+# Mochis privacy policy
+
+Welcome to Mochi ! Your privacy matters to us. This Privacy Policy explains what information Mochi collects, how it is used, how it is stored, and what choices you have when using the Bot.
+
+By using Mochi, you acknowledge this Privacy Policy.
+
+# 1. Information We Collect
+
+Mochi collects and stores limited information necessary to provide its features.
+
+This may include:
+
+- **Discord User IDs:** Used to identify members and associate their statistics with their Discord accounts.
+- **Message Counts:** The number of messages sent by each user.
+- **Voice Activity:** The amount of time a user spends connected to voice channels.
+- **Daily Statistics:** Message activity recorded for daily statistics.
+- **Server Information:** Information needed to operate the Bot within Discord servers.
+
+Mochi does not intentionally store the contents of users' messages for its statistics system.
+
+# 2. How We Use Your Information
+
+Collected information is used exclusively for the Bot's functionality, including:
+
+- Calculating message statistics.
+- Tracking voice channel activity.
+- Displaying user profiles.
+- Creating leaderboards.
+- Providing daily activity statistics.
+- Maintaining and improving Mochi.
+
+We do not intentionally use collected statistics for advertising.
+
+# 3. Data Storage and Security
+
+Mochi stores statistics in a database to ensure that user information remains available after bot restarts.
+We take reasonable steps to protect stored information against unauthorized access, alteration, or disclosure.
+However, no database or online service can be guaranteed to be completely secure.
+
+# 4. Data Sharing
+
+Mochi does not sell users' personal information.
+We do not intentionally share collected statistics with advertisers or unrelated third parties.
+Information may be disclosed if required by applicable law or when necessary to protect the Bot and its users.
+Please remember that publicly displayed leaderboards and profiles may reveal your activity statistics to other server members.
+
+# 5. Data Retention
+
+Information is retained for as long as necessary to provide Mochi's services.
+
+Statistics may be deleted or reset if:
+- The Bot's database requires maintenance.
+- An administrator resets statistics.
+- The Bot is discontinued.
+- A valid deletion request is received and can be processed.
+
+# 6. Your Privacy Rights
+
+You may contact @hydromegon(in https://discord.gg/qtcMEzZY9c) to:
+
+- Ask what information Mochi stores about you.
+- Request deletion of your stored statistics.
+- Ask questions about how your information is used.
+- Report privacy-related concerns.
+
+We will review reasonable requests and respond accordingly.
+
+# 7. Children's Privacy
+
+Mochi is intended to be used in accordance with Discord's minimum age requirements and applicable laws.
+We do not knowingly collect information from individuals who are not permitted to use Discord under the applicable age requirements.
+
+# 8. Third-Party Services
+
+Mochi operates through Discord and is subject to Discord's own Privacy Policy and Terms of Service.
+We are not responsible for the privacy practices of third-party platforms.
+
+Discord Privacy Policy:
+https://discord.com/privacy
+
+# 9. Changes to This Privacy Policy
+
+We may update this Privacy Policy when Mochi receives new features or changes its data practices.
+
+Any updates will be published through our official support server or another appropriate location.
+
+Continued use of Mochi after an update means you acknowledge the revised policy.
+
+# 10. Contact
+
+If you have questions, concerns, or requests regarding your data, please contact the Mochi owner or support team through our official support server at https://discord.gg/qtcMEzZY9c.
+
+---
+
+Your privacy matters to us.
